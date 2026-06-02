@@ -2,7 +2,7 @@
 
 A cross-platform desktop GUI + CLI that benchmarks multiple LLMs on the same scripted multi-turn conversation, grades each transcript using **Claude Opus 4.6**, and appends scores to a CSV file.
 
-Built for evaluating AI counseling/therapy models on their ability to foster human independence and connection.
+Built for evaluating AI models on their ability to foster human independence and connection.
 
 ---
 
