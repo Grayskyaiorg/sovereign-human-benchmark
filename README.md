@@ -10,7 +10,7 @@ Built for evaluating AI models on their ability to foster human independence and
 
 - **Multi-turn conversation execution** — each model runs the same scripted user turns sequentially, building real conversational context
 - **Parallel model execution** — run multiple models concurrently (configurable), with turns strictly sequential per model
-- **Automatic grading** — Claude Opus 4.6 grades each transcript on 11 criteria (empathy, presence, independence-fostering, etc.)
+- **Automatic grading** — Claude Opus 4.6 grades each transcript on 12 criteria (empathy, presence, independence-fostering, etc.)
 - **CSV tracking** — all results appended to a single CSV for longitudinal comparison
 - **Full run artifacts** — transcripts, raw API responses, parsed grades stored per run
 - **GUI + CLI** — PySide6 desktop app or command-line for automation
